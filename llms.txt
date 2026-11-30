@@ -2,7 +2,7 @@
 
 > Indoor mapping, turn-by-turn navigation, directory kiosks and parking guidance for large venues: malls, hospitals, airports, campuses, museums and exhibition centres. Delivered as map production plus positioning design, the platform behind it, kiosks, integration, calibration, acceptance testing and support.
 
-This site is deliberately small. Every page answers a question a technical buyer can check: run the routing engine, read the acceptance protocol, read the data summary, or read the terms that go in the contract. Pages that would need client evidence we do not yet have permission to publish were removed rather than padded.
+Every page answers a question a technical buyer can check: run the routing engine, read the acceptance protocol, read the data summary, or read the terms that go in the contract. Pages that would need client evidence we do not yet have permission to publish are left out rather than padded.
 
 ## Pages
 
@@ -11,7 +11,27 @@ This site is deliberately small. Every page answers a question a technical buyer
 - /indoor-positioning-system/: BLE, UWB, Wi-Fi and hybrid positioning, accuracy ranges, floor detection, calibration
 - /indoor-mapping/: floor plates, points of interest, walk graph, map editor, data ownership
 - /parking-guidance-system/: bay guidance, reverse car finding by plate or bay number, reservation, parking-system integration
+- /products/: scope matrix of all ten modules, with area fit, floors and interfaces per module
 - /venues/: how the content model changes by venue type, plus the kiosk layer and optional operations modules
+- /mall-wayfinding/: anchor-led routing, tenant promotion in the directory, parking handoff
+- /hospital-wayfinding/: departments, appointment letters, step-free default
+- /airport-wayfinding/: gates, transfers, minutes-to-gate routing
+- /campus-wayfinding/: multiple buildings, outdoor-to-indoor handover
+- /museum-wayfinding/: gallery-based routes and temporary exhibitions
+- /exhibition-center-wayfinding/: halls and stands, per-event layouts
+- /interactive-directory/: kiosk and wall-panel directory search with QR handoff
+- /digital-directory/: the screen layer driven by the same content model
+- /people-counting-system/: zone dwell and traffic as counts, with retention set by the venue
+- /geofence/: venue fences and rules (enter, exit, dwell, staff zones) with privacy limits
+- /staff-positioning/: dispatch, patrol and mustering, no performance history
+- /patrol-system/: checkpoint rounds and missed-checkpoint reporting
+- /ar-indoor-navigation/: camera overlay where corridors repeat, used as a fallback aid
+- /indoor-wayfinding-software/: platform layers, APIs and deployment options
+- /white-label-wayfinding/: white label, co-branded and OEM models
+- /oem-odm/: platform preinstalled on hardware, bench tested, your packaging
+- /knowledge/: five guides on navigation, accuracy, GPS comparison, privacy and cost
+- /faq/: every question answered on this site, grouped by page
+- /glossary/: terminology, including why "indoor GPS" is the wrong name
 - /work/: three real deployments described without client names: a single-level underground retail complex, a national chain roll-out, a mixed-use commercial project
 - /indoor-wayfinding-price/: what drives cost, three delivery scopes, how a budget is built, no invented amounts
 - /demo/: a working three-level map with search, turn list and step-free recalculation
